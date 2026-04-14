@@ -1,6 +1,6 @@
 <?php
 $host = 'localhost';
-$db   = 'db_sayur';
+$db   = 'pbp2026';
 $user = 'root';
 $pass = '';
 
